@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API FORKIFY</title>
+    <link rel="shortcut icon" href="image/APIs.webp" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styel.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+</head>
+<body>
+    <!-- loding screen -->
+    <div class="loding d-none">
+        <!-- <span class="loader"></span> -->
+         <div class="loader"></div>
+    </div>
+
+<!-- alertMsg -->
+ <div class="alert alert-danger d-flex align-items-center px-4 position-fixed   d-none " role="alert">
+  <svg xmlns="http://www.w3.org/2000/svg" class="bi flex-shrink-0 me-2 " width="20px" viewBox="0 0 16 16" role="img" aria-label="Warning:">
+    <path d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566zM8 5c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 5.995A.905.905 0 0 1 8 5zm.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+  </svg>
+  <div>
+    Invalid Api Data
+  </div>
+</div>
+<!-- Modal -->
+<div class="modal fade" data-aos="zoom-in-left" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">More Details</h1>
+        <button type="button" class="btn-close " data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center" id="modelDataShow">
+    </div>
+        <ul class="list-unstyled p-3" id="ulData"></ul>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-danger" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    
+<div class="container">
+    <!-- <select class="form-select w-50 mx-auto my-3 text-center fw-bold fs-5">
+        <option value="pizza">pizza</option>
+        <option value="carrot">carrot</option>
+        <option value="corn">corn</option>
+        <option value="cauliflower">cauliflower</option>
+        <option value="asparagus">asparagus</option>
+        <option value="broccoli">broccoli</option>
+        <option value="avocado">avocado</option>
+        <option value="zucchini">zucchini</option>
+        <option value="tomato">tomato</option>
+        <option value="onion">onion</option>
+        <option value="green pepper">green pepper</option>
+    </select> -->
+          <div class=" d-flex mt-4 w-50 mx-auto my-3">
+        <input list="selet" type="text" class="form-control inp">
+        <button class="btn btn-outline-success butt">Search</button>
+        <datalist id="selet" >
+            <option value="pizza">pizza</option>
+            <option value="carrot">carrot</option>
+            <option value="corn">corn</option>
+            <option value="cauliflower">cauliflower</option>
+            <option value="asparagus">asparagus</option>
+            <option value="broccoli">broccoli</option>
+            <option value="avocado">avocado</option>
+            <option value="zucchini">zucchini</option>
+            <option value="tomato">tomato</option>
+            <option value="onion">onion</option>
+            <option value="green pepper">green pepper</option>
+        </datalist>
+      </div>
+      <div class="titleSearch text-center">
+        <h3 class="my-2 shadow  p-2 w-50  mx-auto ">Pizza</h3>
+      </div>
+    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-4 g-4" id="rowData">
+        
+    </div>
+  </div>
+  
+  
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
